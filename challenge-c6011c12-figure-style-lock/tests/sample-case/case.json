@@ -1,0 +1,37 @@
+{
+  "schema_version": "pgstyle/case@1",
+  "case_id": "sample-series-01",
+  "title": "Tumour microenvironment, two-figure series",
+  "style_rules": {
+    "palette": "shared across both figures; receptors and ligands never swap colours",
+    "font": "one family for all labels, title heavier than body",
+    "icons": "same stroke weight and 24px grid as the symbol library"
+  },
+  "figures": [
+    {
+      "figure_id": "fig-01",
+      "title": "Cell composition",
+      "role": "existing figure, supplied as SVG",
+      "source_svg": "fig-01.source.svg",
+      "keep": ["node count", "reading order", "all labels"]
+    },
+    {
+      "figure_id": "fig-02",
+      "title": "Signalling cascade",
+      "role": "new figure to add",
+      "spec": "specs/fig-02.json"
+    }
+  ],
+  "assets": [
+    {"name": "T cell", "file": "assets/tcell.svg"},
+    {"name": "Macrophage", "file": "assets/macrophage.svg"},
+    {"name": "Fibroblast", "file": "assets/fibroblast.svg"},
+    {"name": "ECM", "file": "assets/ecm.svg"},
+    {"name": "cytokine", "file": "assets/cytokine.svg"}
+  ],
+  "output_contract": {
+    "required_fields": ["case_id", "figures", "assets", "style"],
+    "figure_formats": ["svg", "png"],
+    "notes": "one SVG plus one PNG per figure, same basename"
+  }
+}
