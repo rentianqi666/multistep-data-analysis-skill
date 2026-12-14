@@ -1,0 +1,123 @@
+{
+  "schema": "pgstyle/symbols@1",
+  "grid": 24,
+  "stroke_width": 1.6,
+  "default": "sym-sample",
+  "symbols": [
+    {
+      "id": "sym-cell",
+      "label": "cell",
+      "keywords": ["cell", "细胞", "单细胞", "cells", "cell line", "t cell", "b cell", "macrophage", "巨噬细胞", "monocyte", "单核细胞", "fibroblast", "成纤维细胞", "dendritic", "树突状细胞"]
+    },
+    {
+      "id": "sym-cell-cluster",
+      "label": "cell cluster",
+      "keywords": ["cluster", "细胞群", "细胞团", "组织细胞", "organoid", "类器官", "colony"]
+    },
+    {
+      "id": "sym-dna",
+      "label": "DNA",
+      "keywords": ["dna", "基因", "gene", "genome", "基因组", "核酸", "chromosome", "染色体", "rna", "转录"]
+    },
+    {
+      "id": "sym-protein",
+      "label": "protein",
+      "keywords": ["protein", "蛋白", "蛋白质", "enzyme", "酶", "peptide", "多肽", "antibody", "抗体"]
+    },
+    {
+      "id": "sym-molecule",
+      "label": "molecule",
+      "keywords": ["molecule", "分子", "compound", "化合物", "drug", "药物", "metabolite", "代谢物", "ligand", "配体", "cytokine", "细胞因子", "chemokine", "趋化因子", "small molecule", "小分子"]
+    },
+    {
+      "id": "sym-flask",
+      "label": "assay flask",
+      "keywords": ["flask", "烧瓶", "assay", "实验", "reaction", "反应", "culture", "培养", "试剂"]
+    },
+    {
+      "id": "sym-droplet",
+      "label": "liquid / sample",
+      "keywords": ["droplet", "液滴", "liquid", "液体", "sample", "样本", "serum", "血清", "blood", "血液", "plasma", "血浆"]
+    },
+    {
+      "id": "sym-neuron",
+      "label": "neuron",
+      "keywords": ["neuron", "神经元", "nerve", "神经", "brain", "脑", "synapse", "突触", "axon", "轴突"]
+    },
+    {
+      "id": "sym-tissue",
+      "label": "tissue section",
+      "keywords": ["tissue", "组织", "section", "切片", "layer", "分层", "membrane", "膜", "skin", "皮肤", "ecm", "extracellular", "细胞外基质", "基质", "stroma", "间质"]
+    },
+    {
+      "id": "sym-microscope",
+      "label": "microscopy",
+      "keywords": ["microscope", "显微", "microscopy", "成像", "imaging", "confocal", "共聚焦", "荧光", "fluorescence"]
+    },
+    {
+      "id": "sym-sample",
+      "label": "multi-well sample",
+      "keywords": ["plate", "孔板", "well", "样本板", "sample plate", "grid", "阵列", "array", "cohort", "队列", "batch", "批次"]
+    },
+    {
+      "id": "sym-chip",
+      "label": "chip / device",
+      "keywords": ["chip", "芯片", "device", "器件", "sensor", "传感器", "array chip", "微流控", "microfluidic"]
+    },
+    {
+      "id": "sym-instrument",
+      "label": "instrument",
+      "keywords": ["instrument", "仪器", "machine", "设备", "measurement", "测量", "detector", "检测器", "spectrometer", "光谱"]
+    },
+    {
+      "id": "sym-person",
+      "label": "person / cohort",
+      "keywords": ["person", "人", "patient", "患者", "participant", "受试者", "cohort", "人群", "subject", "个体"]
+    },
+    {
+      "id": "sym-arrow-up",
+      "label": "increase",
+      "keywords": ["increase", "上升", "升高", "上调", "up", "upregulated", "促进", "promote", "activation", "激活"]
+    },
+    {
+      "id": "sym-arrow-down",
+      "label": "decrease",
+      "keywords": ["decrease", "下降", "降低", "下调", "down", "downregulated", "抑制", "inhibit", "suppression"]
+    },
+    {
+      "id": "sym-chart",
+      "label": "quantification",
+      "keywords": ["chart", "图表", "quantification", "定量", "bar", "柱状图", "expression", "表达量", "statistics", "统计"]
+    },
+    {
+      "id": "sym-scatter",
+      "label": "scatter / single cell data",
+      "keywords": ["scatter", "散点", "umap", "tsne", "聚类", "cluster plot", "distribution", "分布"]
+    },
+    {
+      "id": "sym-gear",
+      "label": "process / pipeline",
+      "keywords": ["process", "流程", "pipeline", "pipeline step", "机制", "mechanism", "pathway", "通路", "step", "步骤", "model", "模型"]
+    },
+    {
+      "id": "sym-leaf",
+      "label": "plant",
+      "keywords": ["plant", "植物", "leaf", "叶", "crop", "作物", "agriculture", "农业", "seed", "种子"]
+    },
+    {
+      "id": "sym-bacteria",
+      "label": "bacteria",
+      "keywords": ["bacteria", "细菌", "microbe", "微生物", "microbiome", "菌群", "pathogen", "病原", "strain", "菌株"]
+    },
+    {
+      "id": "sym-virus",
+      "label": "virus",
+      "keywords": ["virus", "病毒", "viral", "感染", "infection", "phage", "噬菌体", "sars", "influenza", "流感"]
+    },
+    {
+      "id": "sym-book",
+      "label": "literature / data source",
+      "keywords": ["literature", "文献", "database", "数据库", "dataset", "数据集", "source", "来源", "publication", "论文"]
+    }
+  ]
+}
