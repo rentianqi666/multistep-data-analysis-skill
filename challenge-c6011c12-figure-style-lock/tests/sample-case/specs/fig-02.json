@@ -1,0 +1,28 @@
+{
+  "figure_id": "fig-02",
+  "title": "Cytokine signalling cascade",
+  "subtitle": "Same cohort as fig-01; colours and icons follow the series map",
+  "width": 1600,
+  "height": 900,
+  "panels": [
+    {
+      "id": "A",
+      "title": "Tumour cell to T cell axis",
+      "nodes": [
+        {"id": "n1", "label": "Tumour cell", "symbol": "sym-cell", "role": "primary", "sublabel": "MHC-I low"},
+        {"id": "n2", "label": "Cytokine release", "symbol": "sym-molecule", "role": "secondary", "sublabel": "IL-6, TGF-beta"},
+        {"id": "n3", "label": "T cell", "symbol": "sym-cell-cluster", "role": "success", "sublabel": "CD8+ exhausted"}
+      ],
+      "edges": [
+        {"from": "n1", "to": "n2", "label": "secrete"},
+        {"from": "n2", "to": "n3", "label": "suppress"}
+      ]
+    }
+  ],
+  "legend": [
+    {"role": "primary", "label": "Tumour compartment", "symbol": "sym-cell"},
+    {"role": "secondary", "label": "Soluble mediator", "symbol": "sym-molecule"},
+    {"role": "success", "label": "Immune compartment", "symbol": "sym-cell-cluster"}
+  ],
+  "notes": ["Schematic only; not to scale.", "Matches fig-01 palette and typography."]
+}
