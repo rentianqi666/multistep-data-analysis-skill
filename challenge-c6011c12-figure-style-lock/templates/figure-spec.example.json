@@ -1,0 +1,28 @@
+{
+  "figure_id": "fig-03",
+  "title": "Worked example: a three-object cascade",
+  "subtitle": "Replace the labels with the case's own objects; the structure stays",
+  "width": 1600,
+  "height": 900,
+  "panels": [
+    {
+      "id": "A",
+      "title": "Stimulus to read-out",
+      "nodes": [
+        {"id": "n1", "label": "Stimulus", "symbol": "sym-droplet", "role": "primary", "sublabel": "dose"},
+        {"id": "n2", "label": "Pathway", "symbol": "sym-gear", "role": "secondary", "sublabel": "activation"},
+        {"id": "n3", "label": "Read-out", "symbol": "sym-chart", "role": "success", "sublabel": "expression"}
+      ],
+      "edges": [
+        {"from": "n1", "to": "n2", "label": "induces"},
+        {"from": "n2", "to": "n3", "label": "drives"}
+      ]
+    }
+  ],
+  "legend": [
+    {"role": "primary", "label": "Input", "symbol": "sym-droplet"},
+    {"role": "secondary", "label": "Process", "symbol": "sym-gear"},
+    {"role": "success", "label": "Output", "symbol": "sym-chart"}
+  ],
+  "notes": ["Schematic only.", "One object keeps one symbol and one colour role across the series."]
+}
