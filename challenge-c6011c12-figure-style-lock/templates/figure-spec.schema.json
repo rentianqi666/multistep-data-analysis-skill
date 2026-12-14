@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/pgstyle/figure-spec.schema.json",
+  "title": "Figure spec",
+  "description": "Input for scripts/build_figure.py. Every field except figure_id is optional; missing fields fall back to style/tokens.json.",
+  "type": "object",
+  "required": ["figure_id"],
+  "additionalProperties": false,
+  "properties": {
+    "figure_id": {"type": "string", "description": "Stable id; also the default output basename."},
+    "title": {"type": "string"},
+    "subtitle": {"type": "string"},
+    "width": {"type": "number", "exclusiveMinimum": 0},
+    "height": {"type": "number", "exclusiveMinimum": 0},
+    "panels": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {"type": "string", "description": "Panel label, usually A/B/C."},
+          "title": {"type": "string"},
+          "nodes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["id", "label"],
+              "additionalProperties": false,
+              "properties": {
+                "id": {"type": "string"},
+                "label": {"type": "string"},
+                "sublabel": {"type": "string"},
+                "symbol": {"type": "string", "description": "An id from symbols/index.json."},
+                "role": {"type": "string", "enum": ["primary", "secondary", "accent", "success", "info", "neutral"]},
+                "x": {"type": "number", "description": "Canvas x of the node centre; enables manual layout."},
+                "y": {"type": "number"}
+              }
+            }
+          },
+          "edges": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["from", "to"],
+              "additionalProperties": false,
+              "properties": {
+                "from": {"type": "string"},
+                "to": {"type": "string"},
+                "label": {"type": "string"},
+                "style": {"type": "string", "enum": ["solid", "dashed"]},
+                "arrow": {"type": "boolean"}
+              }
+            }
+          }
+        }
+      }
+    },
+    "legend": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["label"],
+        "additionalProperties": false,
+        "properties": {
+          "label": {"type": "string"},
+          "role": {"type": "string"},
+          "symbol": {"type": "string"}
+        }
+      }
+    },
+    "notes": {"type": "array", "items": {"type": "string"}},
+    "scale_bar": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "length": {"type": "number"},
+        "label": {"type": "string"}
+      }
+    }
+  }
+}
